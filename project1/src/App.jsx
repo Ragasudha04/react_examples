@@ -1,6 +1,4 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 
 function App() {
@@ -11,7 +9,7 @@ function App() {
     
     
   <title>NETRA Robot Monitoring System</title>
-
+<body>
  <header class="topbar">
   <div class="brand">
     <div class="brand-logo">N</div>
@@ -34,7 +32,7 @@ function App() {
   <button id="dispatch-open" type="button">
     + Dispatch Mission</button>
 </header>
-
+</body>
 
 
 
@@ -42,4 +40,4 @@ function App() {
   )
 }
 
-export default App
+export default App;
