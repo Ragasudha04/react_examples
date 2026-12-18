@@ -32,6 +32,7 @@ function App() {
   <button id="dispatch-open" type="button">
     + Dispatch Mission</button>
 </header>
+<script></script>
 </body>
 
 
